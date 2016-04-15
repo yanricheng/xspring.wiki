@@ -1,7 +1,7 @@
- # spring mvc 环境搭建
+ ### spring mvc 环境搭建
  @ (spring mvc) [demo|学习 ]
  - **依赖配置**
-### pom.xm
+###### pom.xm
 ``` java
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -164,7 +164,7 @@
 
 ```
  - **web配置**
- ### xspring\src\main\webapp\WEB-INF\web.xml
+ ###### xspring\src\main\webapp\WEB-INF\web.xml
  ``` java
 <?xml version="1.0" encoding="UTF-8"?>
 <web-app version="3.0" xmlns="http://java.sun.com/xml/ns/javaee"
@@ -201,7 +201,7 @@
 </web-app>
  ```
  - **web mvc 配置**
- ### xspring\src\main\webapp\WEB-INF\spring\appServlet\servlet-context.xml
+ ###### xspring\src\main\webapp\WEB-INF\spring\appServlet\servlet-context.xml
  ```java
 <?xml version="1.0" encoding="UTF-8"?>
 <beans:beans xmlns="http://www.springframework.org/schema/mvc"

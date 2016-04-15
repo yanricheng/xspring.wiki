@@ -1,5 +1,5 @@
-# 不同环境配置不同profiles
-## 两种方式配置profile
+### 不同环境配置不同profiles
+#### 两种方式配置profile
 - **单独filter**：
 ````java
 <profiles>
