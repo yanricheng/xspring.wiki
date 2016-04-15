@@ -221,10 +221,10 @@
 	<resources mapping="/resources/**" location="/resources/" />
 
 	<!-- 页面跳转控制-->
-	<beans:bean class="org.springframework.web.servlet.view.InternalResourceViewResolver">
+	mvc
 		<beans:property name="prefix" value="/WEB-INF/views/" />
 		<beans:property name="suffix" value=".jsp" />
-	</beans:bean>
+	mvc
 
 	<context:component-scan base-package="net.yanrc.xpring" />
 
