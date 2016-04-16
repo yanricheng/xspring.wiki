@@ -61,6 +61,6 @@ mvn jetty:start
 mvn jetty:stop
 ```
 
-- #### 在命令行中都可以不可以debug，但是可以设置通过设置远程调试来debug
-- #### 在intellij 中可以直接在maven projects 面板中选中相应插件的相应处理过程，右键debug运行
-- #### 在eclipse 中可设置debug，然后选取maven debug，然后在命令框中输入要执行的插件及要执行的过程
+- 在命令行中都可以不可以debug，但是可以设置通过设置远程调试来debug
+- 在intellij 中可以直接在maven projects 面板中选中相应插件的相应处理过程，右键debug运行
+- 在eclipse 中可设置debug，然后选取maven debug，然后在命令框中输入要执行的插件及要执行的过程
