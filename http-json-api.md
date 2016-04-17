@@ -99,8 +99,8 @@ Connection: close
 
 {aa}
 ```
-- (1) 请求行 (2) 请求头 (3) 请求行(回车换行，请求内容)
--
+#### (1) 请求行 (2) 请求头 (3) 请求行(回车换行，请求内容)
+
 
 * 响应
 ``` java
@@ -113,9 +113,7 @@ Server: Jetty(9.2.10.v20150310)
 {"head":{"code":"200","msg":"æå","time":"2016-04-17 18:00:51"},"body":{"id":100,"name":"yanrc","password":null,"mobile":null,"email":null}}
 ```
 
-(1) 响应行
-(2) 响应头
-(3) 响应行(回车换行，响应内容)
+#### (1) 响应行 (2) 响应头 (3) 响应行(回车换行，响应内容)
 
 在浏览器的接口中成功返回了一个json字符串，**但是这个结果是有问题的**，请注意这个  *Content-Type: text/html;charset=UTF-8* ,原则
 上，这既然是一个json风格的restful接口，那么返回的是 *Content-Type: application/json;charset=UTF-8*
