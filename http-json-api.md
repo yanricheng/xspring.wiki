@@ -166,8 +166,63 @@ type/subtype(;parameter)? type
 
     **即匹配规则为：最明确的优先匹配。**
 
+ 5. springMVC 处理Content-Type流程
+ - springmvc 首先从请求的Accept解析出客户端可以接收的MediaType
+ *Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8*
+
+``` java
+requestedMediaTypes = {ArrayList@5647}  size = 4
+ 0 = {MediaType@5652} "text/html"
+ 1 = {MediaType@5653} "application/xhtml+xml"
+ 2 = {MediaType@5654} "application/xml;q=0.9"
+ 3 = {MediaType@5655} "*/*;q=0.8"
+```
+
+- springmvc 扫描所有的messageConverters找到支持的所有MediaType
+``` java
+ this.allSupportedMediaTypes = {Collections$UnmodifiableRandomAccessList@5476}  size = 14
+ 0 = {MediaType@5670} "application/json;charset=UTF-8"
+ 1 = {MediaType@5569} "text/html;charset=UTF-8"
+ 2 = {MediaType@5671} "application/xml;charset=UTF-8"
+ 3 = {MediaType@5672} "text/xml;charset=UTF-8"
+ 4 = {MediaType@5673} "application/octet-stream"
+ 5 = {MediaType@5674} "text/plain;charset=ISO-8859-1"
+ 6 = {MediaType@5675} "application/xml"
+ 7 = {MediaType@5676} "text/xml"
+ 8 = {MediaType@5677} "application/x-www-form-urlencoded"
+ 9 = {MediaType@5678} "application/*+xml;charset=UTF-8"
+ 10 = {MediaType@5679} "application/*+xml"
+ 11 = {MediaType@5680} "multipart/form-data"
+ 12 = {MediaType@5681} "application/*+json;charset=UTF-8"
+ 13 = {MediaType@5682} "*/*"
+```
+
+``` java
+
+ this.messageConverters = {ArrayList@5475}  size = 9
+ 0 = {MappingJackson2HttpMessageConverter@5490}
+ 1 = {MappingJackson2XmlHttpMessageConverter@5713}
+ 2 = {ByteArrayHttpMessageConverter@5714}
+ 3 = {StringHttpMessageConverter@5715}
+ 4 = {ResourceHttpMessageConverter@5716}
+ 5 = {SourceHttpMessageConverter@5717}
+ 6 = {AllEncompassingFormHttpMessageConverter@5718}
+ 7 = {MappingJackson2XmlHttpMessageConverter@5719}
+ 8 = {MappingJackson2HttpMessageConverter@5565}
 
 
+ producibleMediaTypes = {ArrayList@5708}  size = 9
+ 0 = {MediaType@5904} "application/json;charset=UTF-8"
+ 1 = {MediaType@5569} "text/html;charset=UTF-8"
+ 2 = {MediaType@5905} "application/xml;charset=UTF-8"
+ 3 = {MediaType@5906} "text/xml;charset=UTF-8"
+ 4 = {MediaType@5907} "application/xml;charset=UTF-8"
+ 5 = {MediaType@5908} "text/xml;charset=UTF-8"
+ 6 = {MediaType@5909} "application/*+xml;charset=UTF-8"
+ 7 = {MediaType@5967} "application/json;charset=UTF-8"
+ 8 = {MediaType@5968} "application/*+json;charset=UTF-8"
+```
+http://blog.csdn.net/jakemind/article/details/51147763
 
 
 

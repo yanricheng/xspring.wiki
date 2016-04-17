@@ -56,7 +56,7 @@
 |Location|用来重定向接收方到非请<br>求URL的位置来完成请<br>求或标识新的资源|Location: http://www.zcmhi.com/archives/94.html|
 |Pragma|包括实现特定的指令，<br>它可应用到响应链上的<br>任何接收方|Pragma: no-cache|
 |Proxy-Authenticate|它指出认证方案和可应<br>用到代理的该URL上的参数|Proxy-Authenticate: Basic|
-|refresh|应用于重定向或一个<br>新的资源被创造，在5秒<br>之后重定向|（由网景提出，被大部分浏览器支持）	|Refresh: 5; url=http://www.zcmhi.com/archives/94.html|
+|refresh|应用于重定向或一个<br>新的资源被创造，在5秒<br>之后重定向(由网景提出，<br>被大部分浏览器支持)|Refresh: 5; url=http://www.zcmhi.com/archives/94.html|
 |Retry-After|	如果实体暂时不可取，通知客户<br>端在指定时间之后再次尝试|	Retry-After: 120|
 |Server|	web服务器软件名称|	Server: Apache|1.3.27 (Unix) (Red-Hat|Linux)|
 |Set-Cookie|	设置Http Cookie|	Set-Cookie: UserID=JohnDoe; Max-Age=3600; Version=1|
