@@ -121,7 +121,7 @@ Server: Jetty(9.2.10.v20150310)
 3. http 请求中的Content-Type讲解
 
  在http请求中，我们都是使用Content-Type来指定不同请求的格式，但是很少人能说出它那那个容许有多少值。
-- ** Conttent-Type*:http请求中MediaType(媒体信息类型)，即http请求中请求体数据类型信息。它的表示方法如下：
+- **Conttent-Type**:http请求中MediaType(媒体信息类型)，即http请求中请求体数据类型信息。它的表示方法如下：
 ``` java
 type/subtype(;parameter)? type
 ```
