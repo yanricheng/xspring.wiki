@@ -27,9 +27,9 @@
 |Pragma|	用来包含实现特定的指令	|Pragma: no-cache|
 |Proxy-Authorization|	连接到代理的授权证书	|Proxy-Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
 |Range	|只请求实体的一部分，指定范围	|Range: bytes=500-999|
-|Referer|	先前网页的地址，当前请求网页紧随其<br>后,即来路 |	Referer: http://www.zcmhi.com/archives/71.html|
-|TE|	客户端愿意接受的传输编码，并通知服务器接<br>受接受尾加<br>头信息	|TE: trailers,deflate;q=0.5|
-|Upgrade|	向服务器指定某种传输协议以便服务器<br>进行转换（如果支持）|	Upgrade: HTTP/2.0, SHTTP/1.3, IRC/6.9, RTA/x11|
-|User-Agent|	User-Agent的内容包含发出请求的<br>用户信息	|User-Agent: Mozilla/5.0 (Linux; X11)|
-|Via	|通知中间网关或代理服务器地址，通信协议	|Via: 1.0 fred, 1.1 nowhere.com (Apache/1.1)|
+|Referer|	先前网页的地址，当前请求<br>网页紧随其后,即来路 |	Referer: http://www.zcmhi.com/archives/71.html|
+|TE|	客户端愿意接受的传输编码，<br>并通知服务器接受接受尾加<br>头信息	|TE: trailers,deflate;q=0.5|
+|Upgrade|	向服务器指定某种传输协议<br>以便服务器进行转换（如果支持）|	Upgrade: HTTP/2.0, SHTTP/1.3, IRC/6.9, RTA/x11|
+|User-Agent|	User-Agent的内容包含发<br>出请求的用户信息	|User-Agent: Mozilla/5.0 (Linux; X11)|
+|Via	|通知中间网关或代理服务器<br>地址，通信协议	|Via: 1.0 fred, 1.1 nowhere.com (Apache/1.1)|
 |Warning|	关于消息实体的警告信息	|Warn: 199 Miscellaneous warning|
