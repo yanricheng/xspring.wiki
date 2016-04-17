@@ -35,6 +35,7 @@
 |Warning|	关于消息实体的警告信息	|Warn: 199 Miscellaneous warning|
 
 # http 响应
+
 |Header                     |	解释    |	示例|
 | :---------------------| -------------------------:| :------------------------: |
 /Accept-Ranges/表明服务器是否支持指<br>定范围请求及哪种类型的分段请求/	Accept-Ranges: bytes/
