@@ -11,7 +11,7 @@
 |Authorization|	HTTP授权的授权证书	|Authorization: Basic QWxhZGRpbjpvcGVuIHNlc2FtZQ==|
 |Cache-Control|	指定请求和响应遵循的缓存机制|	Cache-Control: no-cache|
 |Connection|	表示是否需要持久连接。（HTTP 1.1默认进行持久连接）|	Connection: close|
-|Cookie|	HTTP请求发送时，会把保存在该请求域<br>名下的所有cookie值一起发送给<br>web服务器。	|Cookie: $Version=1; Skin=new;|
+|Cookie|	HTTP请求发送时，会把保存在<br>该请求域名下的所有cookie值<br>一起发送给web服务器。	|Cookie: $Version=1; Skin=new;|
 |Content-Length|	请求的内容长度	|Content-Length: 348|
 |Content-Type|	请求的与实体对应的MIME信息|	Content-Type: application/x-www-form-urlencoded|
 |Date|	请求发送的日期和时间	|Date: Tue, 15 Nov 2010 08:12:31 GMT|
@@ -19,9 +19,9 @@
 |From|	发出请求的用户的Email	|From: user@email.com|
 |Host|	指定请求的服务器的域名和端口号	|Host: www.zcmhi.com|
 |If-Match|	只有请求内容与实体相匹配才有效	|If-Match: “737060cd8c284d8af7ad3082f209582d”|
-|If-Modified-Since|	如果请求的部分在指定时间<br>之后被修改则请求成功，未被修改则返回<br>304代码|	If-Modified-Since: Sat, 29 Oct 2010 19:43:31 GMT|
-|If-None-Match|	如果内容未改变返回304代码，<br>参数为服>务器先前发送的Etag，与服务<br>器回应的Etag比较判断是否改变	|If-None-Match: “737060cd8c284d8af7ad3082f209582d”|
-|If-Range|	如果实体未改变，服务器发送客户端丢<br>失的部分，否则发送整个实体。参数也为<br>Etag	|If-Range: “737060cd8c284d8af7ad3082f209582d”|
+|If-Modified-Since|	如果请求的部分在指定时间<br>之后被修改则请求成功，<br>未被修改则返回304代码|	If-Modified-Since: Sat, 29 Oct 2010 19:43:31 GMT|
+|If-None-Match|	如果内容未改变返回<br>304代码，参数为服务器先前发送的Etag，<br>与服务器回应的Etag比较判断<br>是否改变	|If-None-Match: “737060cd8c284d8af7ad3082f209582d”|
+|If-Range|	如果实体未改变，服务器<br>发送客户端丢失的部分，否则<br>发送整个实体。参数也为Etag	|If-Range: “737060cd8c284d8af7ad3082f209582d”|
 |If-Unmodified-Since|	只在实体在指定时间之后未<br>被修改才请求成功|	If-Unmodified-Since: Sat, 29 Oct 2010 19:43:31 GMT|
 |Max-Forwards|	限制信息通过代理和网关传送的<br>时间	|Max-Forwards: 10|
 |Pragma|	用来包含实现特定的指令	|Pragma: no-cache|
