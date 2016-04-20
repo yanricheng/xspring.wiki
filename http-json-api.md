@@ -387,9 +387,9 @@ producibleMediaTypes = {ArrayList@6882}  size = 7
  6 = {MediaType@6910} "application/*+json;charset=UTF-8"
 ```
 
-# 转换器中的supportedMediaTypes 并不是http响应中的最终Content-Type，服务端根据浏览器请求的Accept字段能接收的，服务端能支持的最佳匹配的Content-Type。
+### 转换器中的supportedMediaTypes 并不是http响应中的最终Content-Type，服务端根据浏览器请求的Accept头字段来决定浏览器能接收的，服务端能支持的最佳匹配的Content-Type。
 
-参考：http://blog.csdn.net/jakemind/article/details/51147763
+参考：[Http请求中Content-Type讲解以及在Spring MVC中的应用 ](http://blog.csdn.net/blueheart20/article/details/45174399)
 
 
 
